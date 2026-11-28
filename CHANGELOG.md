@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.4.1 - 2026-11-28
+
+### Fixes
+
+- review-traffic: the company comes with a paid plan or a free key's first lookups each day ([`37328b0`](https://github.com/internetdata/openai-plugin/commit/37328b022cc13f00239c043e056419f06dfdf45f))
+- README: a key answers every field on a paid plan or a free key's first lookups each day ([`5c85944`](https://github.com/internetdata/openai-plugin/commit/5c859443167f37630b3eca211185ebc42f17bd0b))
+
 ## 1.4.0 - 2026-11-25
 
 ### Features
