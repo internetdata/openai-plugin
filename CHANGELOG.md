@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.4.2 - 2026-11-29
+
+### Fixes
+
+- Skills: a capped answer's lookups come back with the day or a raised cap ([`2f9eeff`](https://github.com/internetdata/openai-plugin/commit/2f9eeff02ffac5d79a2413459c67723f3c6e12be))
+
 ## 1.4.1 - 2026-11-28
 
 ### Fixes
