@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.4.4 - 2026-12-03
+
+### Fixes
+
+- Skills and README: a free key answers the basics on its quota ([`a5ab272`](https://github.com/internetdata/openai-plugin/commit/a5ab272eb1ddf8a41ab0e2e6b16a8e222b454d7c))
+
 ## 1.4.3 - 2026-12-03
 
 ### Fixes
