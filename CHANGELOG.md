@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.1 - 2026-12-04
+
+### Fixes
+
+- review-traffic: an ISP proxy is a datacenter server on ISP address space ([`b8cff91`](https://github.com/internetdata/openai-plugin/commit/b8cff916a2081cda475e9e70484c7a194ed78bc9))
+
 ## 1.5.0 - 2026-12-04
 
 ### Features
