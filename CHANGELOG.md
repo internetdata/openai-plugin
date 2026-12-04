@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.0 - 2026-12-04
+
+### Features
+
+- Skills: a spent quota is quota_exceeded, and review-traffic reads ISP proxies ([`b4536b4`](https://github.com/internetdata/openai-plugin/commit/b4536b45d8edb364c3fa12dc3fee8132964ac6e1))
+
 ## 1.4.4 - 2026-12-03
 
 ### Fixes

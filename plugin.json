@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "internetdata",
-  "version": "1.4.4",
+  "version": "1.5.0",
   "description": "Look up any IP address, AS or domain with InternetData: where an address is, whose network it's on, whether it's a VPN, a proxy, Tor or a hosting provider, whether a bot uses it and whose, a domain's DNS records and an AS's prefixes. Browse the InternetData databases and which ones your organization holds, too.",
   "author": {
     "name": "InternetData",
@@ -102,7 +102,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "A free key answers the basics on its organization's quota, so the skills and README no longer say it answers every field. check-ips, investigate-domain-or-as and review-traffic say an answer past the organization's quota has the basics alone, and to check my_entitlement for when the quota resets. review-traffic names the company on a paid plan. The README says what a free key answers and links the pricing page."
+        "release_notes": "A spent quota now comes back as a quota_exceeded refusal rather than a capped answer, so check-ips, investigate-domain-or-as and review-traffic say that refusal means the organization's quota is spent until it resets, and to check my_entitlement for when. review-traffic reads ISP proxies, proxy servers on an internet service provider's space, as a category of their own, weighed more softly than a datacenter proxy."
       }
     }
   }
