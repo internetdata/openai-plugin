@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.2 - 2026-12-05
+
+### Fixes
+
+- check-ips: names ISP proxies among what it answers ([`f3f6da8`](https://github.com/internetdata/openai-plugin/commit/f3f6da89ac8c5ce47584a13521aade587086728e))
+
 ## 1.5.1 - 2026-12-04
 
 ### Fixes
