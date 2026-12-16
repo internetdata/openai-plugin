@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.0 - 2026-12-16
+
+### Features
+
+- Skills: name IP Place, and review-traffic reads is_place ([`de82a16`](https://github.com/internetdata/openai-plugin/commit/de82a168b9bbd0c6b20eb6fee2bef593143fe497))
+
 ## 1.5.2 - 2026-12-05
 
 ### Fixes
