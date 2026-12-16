@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.1 - 2026-12-16
+
+### Fixes
+
+- README: a paid plan answers more, at the volume you need ([`aa15ea6`](https://github.com/internetdata/openai-plugin/commit/aa15ea6d3d148181ab0e18ec98e1c6a6e822d9bd))
+
 ## 1.6.0 - 2026-12-16
 
 ### Features
