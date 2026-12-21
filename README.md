@@ -1,9 +1,9 @@
-# [<img src="https://s3.internetdata.io/internetdata-public/brand/mark.svg" alt="InternetData" height="28"/>](https://internetdata.io/) InternetData Plugin for ChatGPT and Codex
+# [<img src="https://s3.internetdata.io/internetdata-public/brand/mark.svg" alt="InternetData" height="28"/>](https://internetdata.io/?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin) InternetData Plugin for ChatGPT and Codex
 
 [![version](https://img.shields.io/github/package-json/v/internetdata/openai-plugin?filename=plugin.json)](CHANGELOG.md)
 [![license](https://img.shields.io/github/license/internetdata/openai-plugin)](LICENSE)
 
-The official [InternetData](https://internetdata.io) plugin for [ChatGPT](https://chatgpt.com) and [Codex](https://developers.openai.com/codex).
+The official [InternetData](https://internetdata.io/?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin) plugin for [ChatGPT](https://chatgpt.com) and [Codex](https://developers.openai.com/codex).
 
 InternetData answers what its data says about any IP address, AS or domain, and publishes the databases behind it. With this plugin you can ask about an address, a list of them, a domain or an AS: where an address is, whose network it's on, whether it's a VPN, a proxy, Tor or a hosting provider, whether a bot uses it and whose, a domain's DNS records and an AS's prefixes. You can also ask about the databases: which ones your organization holds, what is inside each, whether a copy you downloaded is intact, and what happened to a download that failed.
 
@@ -17,9 +17,9 @@ codex plugin add internetdata@internetdata
 codex mcp login internetdata
 ```
 
-The last line signs you in with your InternetData account, where you pick the API key Codex should use. Codex never sees the key: our MCP server uses it on your behalf. A key needs the `ip.lookup` scope, shown as Lookups in the console, to look anything up, and the database tools need the `db.download` scope, which your organization's `Default` key has. A free key answers the basics on its organization's quota: where an address is, its network and reverse DNS name, and whether it's Tor, a privacy relay or anycast. A [paid plan](https://internetdata.io/pricing), at the volume you need, answers more. The Codex CLI, its IDE extension and Codex in the ChatGPT desktop app read the same configuration, so one install covers all three. Any account can look into every database. The Open ones, such as Tor IP and ASN, are licensed to every organization from the start and are free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A checksum or a download of the rest needs a license, so [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Evaluation+license) if your organization doesn't have one yet.
+The last line signs you in with your InternetData account, where you pick the API key Codex should use. Codex never sees the key: our MCP server uses it on your behalf. A key needs the `ip.lookup` scope, shown as Lookups in the console, to look anything up, and the database tools need the `db.download` scope, which your organization's `Default` key has. A free key answers the basics on its organization's quota: where an address is, its network and reverse DNS name, and whether it's Tor, a privacy relay or anycast. A [paid plan](https://internetdata.io/pricing?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin), at the volume you need, answers more. The Codex CLI, its IDE extension and Codex in the ChatGPT desktop app read the same configuration, so one install covers all three. Any account can look into every database. The Open ones, such as Tor IP and ASN, are licensed to every organization from the start and are free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). A checksum or a download of the rest needs a license, so [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Evaluation+license&utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin) if your organization doesn't have one yet.
 
-To disconnect Codex, run `codex mcp logout internetdata`, or remove it under Connected applications at https://app.internetdata.io/settings/account/sessions. Access ends within about a minute.
+To disconnect Codex, run `codex mcp logout internetdata`, or remove it under Connected applications at [app.internetdata.io/settings/account/sessions](https://app.internetdata.io/settings/account/sessions?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin). Access ends within about a minute.
 
 ## What's in it
 
@@ -42,7 +42,7 @@ To disconnect Codex, run `codex mcp logout internetdata`, or remove it under Con
 
 ## What it sends
 
-The plugin runs nothing on your machine. ChatGPT or Codex sends the addresses, domains, AS numbers and database IDs you ask about, and the user agent beside an address in what you share, to `https://mcp.internetdata.io/mcp`, which calls the InternetData API with the key you picked and returns the answer. Each request is logged against that key as any API call is. Our privacy policy is at https://internetdata.io/privacy, and questions go to support@internetdata.io.
+The plugin runs nothing on your machine. ChatGPT or Codex sends the addresses, domains, AS numbers and database IDs you ask about, and the user agent beside an address in what you share, to `https://mcp.internetdata.io/mcp`, which calls the InternetData API with the key you picked and returns the answer. Each request is logged against that key as any API call is. Our privacy policy is at [internetdata.io/privacy](https://internetdata.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin), and questions go to support@internetdata.io.
 
 ## Other Libraries
 
@@ -52,7 +52,7 @@ There are official InternetData client libraries available for many languages in
 
 Geolocation, anonymity, ownership, network, service and domain data for any IP address, AS or domain, by API or as databases you download.
 
-[<picture><source media="(prefers-color-scheme: dark)" srcset="https://s3.internetdata.io/internetdata-public/brand/logo-dark.svg"><img src="https://s3.internetdata.io/internetdata-public/brand/logo.svg" alt="InternetData" height="40"/></picture>](https://internetdata.io/)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://s3.internetdata.io/internetdata-public/brand/logo-dark.svg"><img src="https://s3.internetdata.io/internetdata-public/brand/logo.svg" alt="InternetData" height="40"/></picture>](https://internetdata.io/?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin)
 
 ## License
 
