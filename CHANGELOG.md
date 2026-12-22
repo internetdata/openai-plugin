@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.2 - 2026-12-22
+
+### Fixes
+
+- review-traffic: say what each ISP proxy confidence means ([`5d7ea61`](https://github.com/internetdata/openai-plugin/commit/5d7ea61227cf3df3ebe5ba064edcb5b7b95291d8))
+
 ## 1.6.1 - 2026-12-16
 
 ### Fixes
