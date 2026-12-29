@@ -50,7 +50,7 @@ To disconnect Codex, run `codex mcp logout internetdata`, or remove it under Con
 
 The plugin runs nothing on your machine. ChatGPT or Codex sends the addresses, domains, AS numbers and database IDs you ask about, the names of VPN services, and the user agent beside an address in what you share, to `https://mcp.internetdata.io/mcp`, which calls the InternetData API with the key you picked and returns the answer.
 
-If you have it check a file, the whole file goes there, with whatever else is in it, and ChatGPT asks you first. We delete the file once it's read, and the checked copy within two days.
+If you have it check a file, the whole file goes there, with whatever else is in it, and ChatGPT asks you first. We delete the file once it's read. The checked copy is kept for up to two days, and so is a list of addresses you check in ChatGPT, so that it can open the list beside the chat and you can save it.
 
 Each request is logged against that key as any API call is. Our privacy policy is at [internetdata.io/privacy](https://internetdata.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin), and questions go to support@internetdata.io.
 
