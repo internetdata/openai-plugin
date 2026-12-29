@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.2 - 2026-12-29
+
+### Fixes
+
+- Skills: ask before a long list goes past the quota, since that can be billed ([`0545672`](https://github.com/internetdata/openai-plugin/commit/05456726d6bfd8088bb5c93b4b6d4f2fa0ee7efd))
+
 ## 1.7.1 - 2026-12-29
 
 ### Fixes
