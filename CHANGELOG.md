@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.1 - 2026-12-29
+
+### Fixes
+
+- Skills: say what going past the quota costs before asking, and look up a long list of domains in hundreds ([`f357826`](https://github.com/internetdata/openai-plugin/commit/f3578265179b7a10193dbd04d025e2b43bfa2433))
+
 ## 1.7.0 - 2026-12-29
 
 ### Features
