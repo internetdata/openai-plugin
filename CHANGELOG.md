@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.3 - 2026-12-29
+
+### Fixes
+
+- review-traffic: say plainly that a low ISP proxy match is the least sure one ([`f5175da`](https://github.com/internetdata/openai-plugin/commit/f5175da5c9cf4cab9927d7ea598b4dc6536e30c6))
+
 ## 1.6.2 - 2026-12-22
 
 ### Fixes
