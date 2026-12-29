@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.0 - 2026-12-29
+
+### Features
+
+- Skills: read a list answered short, look up several domains or ASNs at once, and hand a file over whole ([`712200f`](https://github.com/internetdata/openai-plugin/commit/712200f9386f02f52fdfe8b93c43e758d23e0929))
+
 ## 1.6.3 - 2026-12-29
 
 ### Fixes
