@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.4 - 2026-12-29
+
+### Fixes
+
+- Skills: count an address under every kind it is, not its first alone ([`fe190a3`](https://github.com/internetdata/openai-plugin/commit/fe190a38554f18af68423b884205746ed514d393))
+- Skills: say before a file goes that a free key has only 10 of its addresses checked ([`fe190a3`](https://github.com/internetdata/openai-plugin/commit/fe190a38554f18af68423b884205746ed514d393))
+
 ## 1.7.3 - 2026-12-29
 
 ### Fixes
