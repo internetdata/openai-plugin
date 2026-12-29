@@ -11,7 +11,7 @@ description: Screen a batch of signups, logins, orders, reviews or log lines for
 4. Before you conclude anything, see what wasn't checked, and say so:
    - A field in `coverage.not_included` isn't in the key's plan, so nobody checked that category. Never report a record as clean on it.
    - `unanswered` counts what got no answer, and `errors` says why. Report those records as unchecked. Where the reason is `quota_exceeded`, the organization's quota is used, and `my_entitlement` says when it resets.
-   - `check_file` refuses a file that needs more lookups than the quota has left. Give the person both numbers and ask. Call it again with `allow_past_quota: true` only once they say yes.
+   - `check_file` refuses a file that needs more lookups than the quota has left, and says what going on would do: the rest is billed, or only the addresses that appear most are checked. Tell the person that and both numbers, and ask. Call it again with `allow_past_quota: true` only once they say yes.
    - The rows stop at 250 for `lookup_ips` and at 100 for `check_file`, flagged ones first, and `left_out` says how many more there are. For a file, all of them are in the CSV that came back.
 5. Join the rows back onto the records, and say which column the address came from (`file.ip_column`, for a file). A row's `kinds` are the full answer's flags without `is_`, and the first is the one it's counted under:
    - `resproxy`, `mobproxy`: residential or mobile proxy. The address looks like a home or phone connection but is resold, which is the strongest signal of the set.
