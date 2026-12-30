@@ -2,6 +2,14 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.5 - 2026-12-30
+
+### Fixes
+
+- Skills: say how many addresses of a hosting or proxy count are privacy relays, whose people only have a privacy setting on ([`e054f5c`](https://github.com/internetdata/openai-plugin/commit/e054f5cf829d882232d0bee37f6ce90ab59af3cf))
+- Skills: say that lookups past the quota are billed without end where your organization has no hard limit ([`e054f5c`](https://github.com/internetdata/openai-plugin/commit/e054f5cf829d882232d0bee37f6ce90ab59af3cf))
+- `database-files`: say how to have each new build of a database sent to your own storage or a webhook ([`e054f5c`](https://github.com/internetdata/openai-plugin/commit/e054f5cf829d882232d0bee37f6ce90ab59af3cf))
+
 ## 1.7.4 - 2026-12-29
 
 ### Fixes
