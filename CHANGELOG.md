@@ -2,6 +2,15 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.6 - 2026-12-31
+
+### Fixes
+
+- `database-files`: say what the Open databases' license asks, which is only of people who share the data itself or publish a changed copy of it ([`4e5c06f`](https://github.com/internetdata/openai-plugin/commit/4e5c06f709841386cca6eca31bc0b9a81bf49866))
+- Skills: call a server that answers DNS a DNS server, and an open one only where it looks names up for anybody ([`4e5c06f`](https://github.com/internetdata/openai-plugin/commit/4e5c06f709841386cca6eca31bc0b9a81bf49866))
+- Skills: say that a privacy relay can be a company's web gateway, and that a count of relays is partial where the list was cut short ([`4e5c06f`](https://github.com/internetdata/openai-plugin/commit/4e5c06f709841386cca6eca31bc0b9a81bf49866))
+- Skills: ask for every row on the first call, since asking again can count against your quota again ([`4e5c06f`](https://github.com/internetdata/openai-plugin/commit/4e5c06f709841386cca6eca31bc0b9a81bf49866))
+
 ## 1.7.5 - 2026-12-30
 
 ### Fixes
