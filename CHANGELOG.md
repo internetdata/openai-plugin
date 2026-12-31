@@ -2,6 +2,14 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.7 - 2026-12-31
+
+### Fixes
+
+- Skills: call a count of privacy relays partial only where flagged addresses were left out of the answer ([`67b7a07`](https://github.com/internetdata/openai-plugin/commit/67b7a07625457db9fe392d625c867582daf31f0c))
+- Skills: count relays from the rows of the first call, since asking again can count against your quota again ([`67b7a07`](https://github.com/internetdata/openai-plugin/commit/67b7a07625457db9fe392d625c867582daf31f0c))
+- Skills: say where to read whether a DNS server looks names up for anybody ([`67b7a07`](https://github.com/internetdata/openai-plugin/commit/67b7a07625457db9fe392d625c867582daf31f0c))
+
 ## 1.7.6 - 2026-12-31
 
 ### Fixes
