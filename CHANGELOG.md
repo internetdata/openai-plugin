@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.8 - 2027-01-02
+
+### Fixes
+
+- `database-files`: say that whatever you publish that builds on an Open database's data, such as your own database with it merged in, keeps its license and says what you changed ([`9ba2775`](https://github.com/internetdata/openai-plugin/commit/9ba2775151cac954c0886f8fbc7aa52f1ebcc1b3))
+
 ## 1.7.7 - 2026-12-31
 
 ### Fixes
